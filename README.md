@@ -454,4 +454,5 @@ More in [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) and [`docs/DATA_SOURCES.md`
 
 <a href="https://tryhindsight-bdd8hufna5e8bpgz.westus3-01.azurewebsites.net/"><b>🌾 Look back at your land →</b></a>
 
+tryhindsight.earth domain is temporarily down by us and will be back soon. Meanwhile we have replaced the domain with Azure provided domain, app is fully functional at that address. ENJOY!!
 </div>
