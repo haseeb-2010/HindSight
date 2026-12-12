@@ -452,6 +452,6 @@ More in [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) and [`docs/DATA_SOURCES.md`
 
 <br><br>
 
-<a href="https://tryhindsight.earth"><b>🌾 Look back at your land →</b></a>
+<a href="https://tryhindsight-bdd8hufna5e8bpgz.westus3-01.azurewebsites.net/"><b>🌾 Look back at your land →</b></a>
 
 </div>
