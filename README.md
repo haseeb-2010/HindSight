@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://tryhindsight.earth">
+<a href="[https://tryhindsight.earth](https://tryhindsight-bdd8hufna5e8bpgz.westus3-01.azurewebsites.net/)">
   <img src="frontend/public/social/hindsight-preview.jpg" alt="HindSight: Look back at your land. Replay 40 years of NASA weather on your field and compare crop rotations side by side." width="100%">
 </a>
 
@@ -27,7 +27,7 @@ so a farmer can see how their crop rotation, and the alternatives, would have fa
   <img alt="Tests" src="https://img.shields.io/badge/tests-199_passing-33594a">
 </p>
 
-[**Try it live**](https://tryhindsight.earth) ·
+[**Try it live**]([https://tryhindsight.earth](https://tryhindsight-bdd8hufna5e8bpgz.westus3-01.azurewebsites.net/) ·
 [The idea](#-the-idea) ·
 [Features](#-features) ·
 [How it works](#-how-it-works) ·
