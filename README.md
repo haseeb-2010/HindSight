@@ -27,7 +27,7 @@ so a farmer can see how their crop rotation, and the alternatives, would have fa
   <img alt="Tests" src="https://img.shields.io/badge/tests-199_passing-33594a">
 </p>
 
-[**Try it live**]([https://tryhindsight.earth](https://tryhindsight-bdd8hufna5e8bpgz.westus3-01.azurewebsites.net/) ·
+[**Try it live**](https://tryhindsight-bdd8hufna5e8bpgz.westus3-01.azurewebsites.net/) ·
 [The idea](#-the-idea) ·
 [Features](#-features) ·
 [How it works](#-how-it-works) ·
